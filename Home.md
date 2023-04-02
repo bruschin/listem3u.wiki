@@ -1,6 +1,6 @@
 # 😀 Bienvenue dans le Wiki du projet listem3u !
 
-## En construction :
+## 👷 En construction :
 * actuellement = Initialisation sur github de la version V1.3.
 * Les pushs déclenchent l'orchestrateur github actions, qui permet de vérifier la conformité de la qualité du code python (10/10) et de la résolution 5/5 des tests unitaires, avec pylint et pytest. 
 * Une autodocumentation générée avec sphinx est poussée [sur github pages](https://bruschin.github.io/listem3u/).
