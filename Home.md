@@ -6,9 +6,11 @@
 * Une autodocumentation générée avec sphinx est poussée [sur github pages](https://bruschin.github.io/listem3u/).
 * Les développements sont assurés dans une VM en ubuntu:22.04.2 avec Visual Studio Code et des plugins.
 
-### TODOs
-* créer un branche release/V1.4 qui aura pour but d'être mergée dans main, une fois finalisée, et avec pose d'un TAG V1.4
-* créer une "issue" sur la branche release/V1.4, pour demander l'intégration d'une vérification sonarqube dans le pipeline github action.
-cette Issue devra créer automatiquemet une nouvelle branche de développement et qui aura pour but d'être mergée dans release/V1.4 à l'aide de pull_request/push_request et au final être supprimée automatiquement.
+## Fait:
+* création d'une branche release/V1.4 qui aura pour but d'être mergée dans main avec pose d'un TAG V1.4
+* création d'une "issue" sur la branche release/V1.4, pour développer l'intégration d'une vérification sonarqube dans le pipeline github action. Cette Issue devra créer automatiquemet une nouvelle branche de développement et qui aura pour but d'être mergée dans release/V1.4 à l'aide de pull_request/push_request et au final être supprimée automatiquement.
+* Vérification du fonctionnement du pipeline avec la nouvelle branche? adaptation yml + configuration environnement github-action pour donner droit d'utilisation à la nouvelle branche.
 
+## TODOs
+* Tenter de scinder le fonctionnement du pipeline en 2. 1 build 2 deploy
 
