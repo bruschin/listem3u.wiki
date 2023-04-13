@@ -9,10 +9,10 @@
 ## Fait:
 * protection de la brance main. n'accepte que les merge et après validation.
 * création d'une branche "releases" qui aura pour but d'être mergée dans "main" avec la pose d'un TAG de version à chaque fois. 
-* TODO redéfinir le nom de cette branche (= developpements ?). S'inspirer de git-flow.
 * création d'"issues" sur la branche releases, pour développer.
 * ces Issues devront créer automatiquemet une nouvelle branche ayant pour but final d'être intégrées dans releases à l'aide de pull_request et d'être nsuite supprimées automatiquement.
 
 ## TODOs
 * Tenter de scinder le fonctionnement du pipeline en 3 jobs plutôt quen steps séquentiels. 1 build 2 deploy 3 sonar
+* Redéfinir le nom de la branche releases (= developpements ?). S'inspirer de git-flow.
 
