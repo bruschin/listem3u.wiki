@@ -8,12 +8,14 @@
 * Mise au point et tests de plusieurs versions du workflow github action.
 
 ## Fait:
-* protection de la brance main. n'accepte que les merge et après validation.
+* protection de la brance main. n'accepte que les merge et après validation/review du code.
 * création d'une branche "releases" qui aura pour but d'être mergée dans "main" avec la pose d'un TAG de version à chaque fois. 
-* création d'"issues" sur la branche releases, pour développer.
-* ces Issues devront créer automatiquemet une nouvelle branche ayant pour but final d'être intégrées dans releases à l'aide de pull_request et d'être nsuite supprimées automatiquement.
+* création d'"issues" sur la branche releases, pour développer chaque nouvelle release.
+* ces Issues devront créer automatiquemet une nouvelle branche ayant pour but final d'être intégrées dans releases à l'aide de pull_request et d'être ensuite supprimées automatiquement.
+* le fonctionnement du pipeline se fait au choix en 4 jobs plutôt qu'en 3 steps séquentiels. 1 build + création cache 2 deploy + récupération cache  3 sonar + récupération cache + 4 destruction du cache tampon créé.
 
 ## TODOs
-* Tenter de scinder le fonctionnement du pipeline en 3 jobs plutôt quen steps séquentiels. 1 build 2 deploy 3 sonar
+* Tenter de scinder le fonctionnement du pipeline en 4 fichiers yaml.
 * Redéfinir le nom de la branche releases (= developpements ?). S'inspirer de git-flow.
+* Trouver une procédure pour intégrer une nouvelle release dans main en respectant les protections mises en place.
 
