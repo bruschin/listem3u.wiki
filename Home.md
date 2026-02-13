@@ -14,6 +14,24 @@
 * ces Issues devront créer automatiquemet une nouvelle branche ayant pour but final d'être intégrées dans releases à l'aide de pull_request et d'être ensuite supprimées automatiquement.
 * le fonctionnement du pipeline se fait au choix en 4 jobs plutôt qu'en 3 steps séquentiels. 1 build + création cache 2 deploy + récupération cache  3 sonar + récupération cache + 4 destruction du cache tampon créé.
 
+Visual Studio Code : settings.json
+{
+    "git.autofetch": true,
+    "editor.rulers": [
+    {
+       "column": 80,
+       "color": "#ff00FF"
+    }
+    ],
+    "git.confirmSync": false,
+    "editor.tabSize": 2,
+    "editor.stickyTabStops": true,
+    "terminal.integrated.tabStopWidth": 2,
+    "editor.autoIndent": "advanced",
+    "editor.autoIndentOnPaste": true,
+    "editor.indentSize": "tabSize"
+}
+
 ## TODOs
 * Tenter de scinder le fonctionnement du pipeline en 4 fichiers yaml.
 * Redéfinir le nom de la branche releases (= developpements ?). S'inspirer de git-flow.
