@@ -37,3 +37,7 @@ Visual Studio Code : settings.json
 * Redéfinir le nom de la branche releases (= developpements ?). S'inspirer de git-flow.
 * Trouver une procédure pour intégrer une nouvelle release dans main en respectant les protections mises en place.
 
+## V2.0.0 => note Warning Gateway sonarqube echec 
+
+<img width="1139" height="202" alt="Capture d’écran 2026-02-13 103446" src="https://github.com/user-attachments/assets/8a6d429e-2009-4847-9cfb-4259fe624f28" />
+
